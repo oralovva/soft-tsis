@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Arailym Oralova — Contact</title>
+<meta name="description" content="How to contact Arailym Oralova by e-mail, and the site privacy statement.">
+<meta name="theme-color" content="#0e5c5c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/content.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" data-internal data-i18n="brand">Arailym Oralova</a>
+    <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+      <button type="button" data-lang="kk" lang="kk" aria-pressed="false" aria-label="KK, Қазақша">KK</button>
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="RU, Русский">RU</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="EN, English">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-i18n-attr="aria-label:nav.menu"><span class="menu-icon" aria-hidden="true"></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+      <ul>
+          <li><a href="index.html" data-internal data-nav="home" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-internal data-nav="education" data-i18n="nav.education">Education</a></li>
+          <li><a href="achievements.html" data-internal data-nav="achievements" data-i18n="nav.achievements">Achievements</a></li>
+          <li><a href="projects.html" data-internal data-nav="projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="contact.html" data-internal data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="container page-head">
+    <h1 data-i18n="contact.h1">Contact</h1>
+    <p class="lead" data-i18n="contact.lead">The easiest way to reach me is by e-mail.</p>
+  </section>
+
+  <section class="container section">
+    <div class="contact-grid">
+      <div>
+        <div class="card reveal">
+          <h2 data-i18n="contact.email.label">E-mail</h2>
+          <p><a class="email" id="email-link" href="mailto:kss00779@mail.ru">kss00779@mail.ru</a></p>
+          <div class="actions">
+            <button class="btn btn-primary" type="button" id="copy-email" data-i18n="contact.copy">Copy e-mail</button>
+            <a class="btn btn-ghost" href="mailto:kss00779@mail.ru" data-i18n="contact.write">Write an e-mail</a>
+          </div>
+          <p class="status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="card reveal" id="privacy">
+          <h2 data-i18n="privacy.h">Privacy statement</h2>
+          <ul class="plain-list">
+            <li data-i18n="privacy.p1">No cookies, trackers or analytics.</li>
+            <li data-i18n="privacy.p2">Only your chosen language is stored in your browser (localStorage).</li>
+            <li data-i18n="privacy.p3">Phone number, home address, ID numbers, grades and documents are not published.</li>
+            <li data-i18n="privacy.p4">No third-party scripts or fonts are loaded.</li>
+          </ul>
+        </div>
+      </div>
+      <form class="card reveal" id="contact-form" novalidate>
+        <h2 data-i18n="form.h">Write a message</h2>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">Your name</label>
+          <input id="f-name" name="name" type="text" maxlength="60" required aria-describedby="err-name" autocomplete="name">
+          <p class="field-error" id="err-name" data-error-for="name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="form.email">Your e-mail</label>
+          <input id="f-email" name="email" type="email" maxlength="120" required aria-describedby="err-email" autocomplete="email">
+          <p class="field-error" id="err-email" data-error-for="email" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-msg" data-i18n="form.msg">Message</label>
+          <textarea id="f-msg" name="message" rows="5" maxlength="500" required aria-describedby="err-message"></textarea>
+          <p class="field-error" id="err-message" data-error-for="message" hidden></p>
+        </div>
+        <button class="btn btn-primary" type="submit" data-i18n="form.send">Prepare e-mail</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="note" data-i18n="form.note">This form only opens your own e-mail app. Nothing is sent to or stored on this website.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p data-i18n="footer.copy">© 2026 Arailym Oralova · KBTU · Information Systems</p>
+      <p data-i18n="footer.built">Built with HTML, CSS and JavaScript · AI-assisted, human-reviewed</p>
+    </div>
+    <div class="footer-links">
+      <a href="contact.html#privacy" data-internal data-i18n="footer.privacy">Privacy statement</a>
+      <a href="#top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
